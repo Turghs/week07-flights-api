@@ -1,0 +1,7 @@
+Booking ID: ae393fb5-97e6-43fa-8129-441388424b34
+Booking Date: 2025-10-03T15:13:25.084597800Z
+Flight ID: 1817d7dd-ea10-4732-b877-baa87c171c15
+Flight Number: AA448
+Customer: John Doe
+Departure: 2025-10-06T12:00:00Z
+Arrival: 2025-10-06T19:00:00Z
